@@ -1,0 +1,3 @@
+# Внешние зависимости проекта (установка: pip install -r requirements.txt)
+flask>=3.0.0
+requests>=2.31.0
